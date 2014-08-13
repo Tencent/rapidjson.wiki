@@ -4,12 +4,12 @@ Version 1.0 Development Plan
 - [x] Removes setjmp/longjmp
 - [x] Better error handling
 - [x] Deep copy
-- [ ] Improve API for better usage
+- [x] Improve API for better usage
  - [x] Add overloaded function for Parse() instead of Parse<0>
- - [ ] Constant string safety
+ - [x] Constant string safety
 - [ ] Compare performance with other new libraries
-- [ ] Performance optimization
-- [ ] Rewrite user guide
+- [x] Performance optimization
+- [x] Rewrite user guide
  - [x] Make compiled user guide with API reference online
 - [ ] More examples, including a simple serialization framework
 - [ ] Throughout tests on major platforms/compilers
