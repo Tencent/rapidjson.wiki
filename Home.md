@@ -1,3 +1,3 @@
-Welcome to the rapidjson wiki!
+Welcome to the RapidJSON wiki!
 
-[[Roadmap]]
+[[Related Projects]]
