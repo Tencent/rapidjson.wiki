@@ -1,6 +1,7 @@
 ## cocos2d-x
 
 <img src="http://www.cocos2d-x.org/attachments/801/cocos2dx_portrait.png" width=200>
+
 [cocos2d-x](https://github.com/cocos2d/cocos2d-x) is a multi-platform framework for building 2d games, interactive books, demos and other graphical applications. It is based on cocos2d-iphone, but instead of using Objective-C, it uses C++. It works on iOS, Android, Windows Phone, OS X, Windows and Linux.
 
 It uses RapidJSON for reading/writing game assets in JSON format.
@@ -17,7 +18,7 @@ It uses RapidJSON for performance tests.
 
 ## Microsoft Bond
 
-[https://github.com/Microsoft/bond](Microsoft Bond) is a cross-platform framework for working with schematized data. It supports cross-language de/serialization and powerful generic mechanisms for efficiently manipulating data. Bond is broadly used at Microsoft in high scale services.
+[Microsoft Bond](https://github.com/Microsoft/bond) is a cross-platform framework for working with schematized data. It supports cross-language de/serialization and powerful generic mechanisms for efficiently manipulating data. Bond is broadly used at Microsoft in high scale services.
 
 It uses RapidJSON for JSON parsing and generation.
 
