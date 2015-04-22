@@ -1,3 +1,9 @@
+## autojsoncxx
+
+[autojsoncxx](https://github.com/netheril96/autojsoncxx) ia a header-only library and a code generator to automagically translate between JSON and C++ types.
+
+Based on RapidJSON.
+
 ## cocos2d-x
 
 <img src="http://www.cocos2d-x.org/attachments/801/cocos2dx_portrait.png" width=200>
