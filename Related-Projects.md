@@ -18,6 +18,10 @@ The goal of [ANGLE](https://chromium.googlesource.com/angle/angle/) is to allow 
 
 It uses RapidJSON for performance tests.
 
+## keyvi
+
+[keyvi](https://github.com/cliqz/keyvi) is a key value index based on finite state technology.
+
 ## lua-rapidjson
 
 [lua-rapidjson](https://github.com/xpol/lua-rapidjson) is a very fast JSON module for LuaJIT 2.0/2.1 and Lua 5.1/5.2/5.3.It is based on RapidJSON C++ library.
