@@ -32,6 +32,12 @@ It uses RapidJSON for performance tests.
 
 It uses RapidJSON for JSON parsing and generation.
 
+## python-rapidjson
+
+[python-rapidjson](https://github.com/kenrobbins/python-rapidjson) is a Python wrapper around RapidJSON. RapidJSON is an extremely fast C++ json serialization library.
+
+We do not support legacy python versions, you will need to upgrade to Python 3 to use this library.
+
 ## xchange
 
 [https://github.com/xpol/xchange](xchange) is a simple project that build a bridge between: msgpack-c, jsoncpp and RapidJSON.
