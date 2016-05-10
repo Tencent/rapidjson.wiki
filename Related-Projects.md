@@ -20,6 +20,8 @@ It uses RapidJSON for performance tests.
 
 ## Goldfish
 
+<img src="https://en.wikipedia.org/wiki/Goldfish#/media/File:Goldfish3.jpg" width=200 />
+
 [Goldfish](https://github.com/OneNoteDev/GoldFish) is an ultra low memory, high speed JSON and CBOR parser/serializer. Uses a constant amount of memory regardless of JSON document size. On par with rapidjson's performance (benchmarks on Goldfish's front page). 
 
 ## keyvi
