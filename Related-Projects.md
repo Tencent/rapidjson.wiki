@@ -18,6 +18,10 @@ The goal of [ANGLE](https://chromium.googlesource.com/angle/angle/) is to allow 
 
 It uses RapidJSON for performance tests.
 
+## Goldfish
+
+[Goldfish](https://github.com/OneNoteDev/GoldFish) is an ultra low memory, high speed JSON and CBOR parser/serializer. Uses a constant amount of memory regardless of JSON document size. On par with rapidjson's performance (benchmarks on Goldfish's front page). 
+
 ## keyvi
 
 [keyvi](https://github.com/cliqz/keyvi) is a key value index based on finite state technology.
