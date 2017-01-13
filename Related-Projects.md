@@ -42,6 +42,12 @@ It uses RapidJSON for JSON parsing and generation.
 
 We do not support legacy python versions, you will need to upgrade to Python 3 to use this library.
 
+## restc-cpp
+
+[restc-cpp](https://github.com/jgaa/restc-cpp) is a modern C++ REST Client library aimed at interacting with REST API's. It contains a C++ HTTP client, C++2Json/Json2C++ template based non-intrusive serialization and some high level classes to make it simple and easy to use. Works with Linux (g++, clang), macOS (clang) and Windows (MSVC). 
+
+Based on RapidJSON.
+
 ## xchange
 
 [https://github.com/xpol/xchange](xchange) is a simple project that build a bridge between: msgpack-c, jsoncpp and RapidJSON.
